@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #384c17;
+    --secondary: #8bc34a;
+    --highlight: #a0522d;
+    --bg: #f0e6d2;
+}
+
+body {
+    font-family: 'Caveat', cursive;
+    background: var(--bg);
+    padding-top: 80px;
+}
+
+/* Container */
+.container {
+    width: min(92%, 900px);
+    margin: auto;
+}
+
+/* Header */
+header {
+    background: var(--primary);
+    color: white;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    padding: 1rem 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1.2rem;
+    letter-spacing: 2px;
+}
+
+/* Language Button */
+.lang-button {
+    background: var(--highlight);
+    color: white;
+    padding: 0.5rem 1rem;
+    border: none;
+    cursor: pointer;
+    font-family: 'Oswald', sans-serif;
+}
+
+/* Sections */
+section {
+    background: #fff;
+    padding: 2.5rem;
+    margin-bottom: 2rem;
+    text-align: center;
+    border: 3px solid var(--primary);
+    box-shadow: 6px 6px 0 var(--highlight);
+}
+
+/* Hero */
+#hero h2 {
+    font-family: 'Oswald', sans-serif;
+    font-size: 2.5rem;
+    color: var(--primary);
+}
+
+#product-info {
+    font-size: 1.5rem;
+    color: var(--highlight);
+    margin-top: 0.5rem;
+}
+
+/* Placeholder */
+.image-placeholder {
+    margin-top: 1.5rem;
+    padding: 2rem;
+    background: var(--secondary);
+    color: white;
+    border: 3px dashed white;
+}
+
+.image-placeholder span {
+    font-family: 'Oswald', sans-serif;
+    font-size: 1rem;
+}
+
+/* Events */
+#events-detail {
+    margin-top: 0.5rem;
+    font-size: 1.3rem;
+    color: var(--highlight);
+}
+
+/* Contact */
+.phone-numbers a {
+    font-family: 'Oswald', sans-serif;
+    color: var(--secondary);
+    text-decoration: none;
+    margin: 0 0.3rem;
+}
+
+/* WhatsApp */
+.whatsapp-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: 1rem;
+    background: #25d366;
+    color: white;
+    padding: 1rem 2rem;
+    text-decoration: none;
+    font-family: 'Oswald', sans-serif;
+}
+
+/* Footer */
+footer {
+    background: var(--highlight);
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    font-family: 'Oswald', sans-serif;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    header .container {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
+
